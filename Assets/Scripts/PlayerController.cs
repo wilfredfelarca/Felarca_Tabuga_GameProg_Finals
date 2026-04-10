@@ -33,8 +33,7 @@ public class PlayerController : MonoBehaviour
         // Rotate player to face mouse
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90f;
         transform.rotation = Quaternion.Euler(0, 0, angle);
-    
-        // Shoot
+        
         if (Input.GetMouseButton(0) && Time.time >= nextFireTime)
         {
             Shoot();
@@ -87,7 +86,7 @@ public class PlayerController : MonoBehaviour
         {
             GameObject targetHeart = heartIcons[heartIndex];
         
-            // Blink life
+            // Blink life icon
             for (int i = 0; i < 5; i++)
             {
                 targetHeart.SetActive(false);
@@ -96,8 +95,7 @@ public class PlayerController : MonoBehaviour
                 yield return new WaitForSeconds(0.1f);
             }
         }
-    
-        // Final UI update
+        
         UpdateHeartUI();
         isInvincible = false;
     }

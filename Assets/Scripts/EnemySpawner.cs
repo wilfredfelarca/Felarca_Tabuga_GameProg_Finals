@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
 {
-    public GameObject[] enemyPrefabs; // Array of enemy types
+    public GameObject[] enemyPrefabs;
     public float spawnInterval = 1.5f;
     private float timer = 0f;
 
